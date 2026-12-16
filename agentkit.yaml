@@ -1,7 +1,7 @@
 common:
-  agent_name: workspace_verify
-  entry_point: agent.py
-  description: AgentKit project workspace_verify - Agent Server App
+  agent_name: tongbu
+  entry_point: tongbu.py
+  description: AgentKit project tongbu - Agent Server App
   language: Python
   language_version: "3.12"
   agent_type: WebServer App
@@ -15,7 +15,7 @@ launch_types:
     image_tag: "{{timestamp}}"
     cr_instance_name: agentkit-platform-{{account_id}}
     cr_namespace_name: agentkit
-    cr_repo_name: workspace_verify
+    cr_repo_name: tongbu
     cr_auto_create_instance_type: Micro
     build_timeout: 3600
     cp_workspace_name: agentkit-cli-workspace
